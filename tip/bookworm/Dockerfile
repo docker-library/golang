@@ -114,7 +114,7 @@ RUN set -eux; \
 		gcc \
 		libc6-dev \
 		make \
-		pkg-config \
+		pkgconf \
 	; \
 # go depends on "gold" explicitly on arm64
 # https://github.com/docker-library/golang/issues/570 (go depends on "gold" explicitly on arm64)
