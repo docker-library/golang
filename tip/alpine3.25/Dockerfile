@@ -4,11 +4,11 @@
 # PLEASE DO NOT EDIT IT DIRECTLY.
 #
 
-FROM alpine:3.23 AS build
+FROM alpine:3.25 AS build
 
 ENV PATH /usr/local/go/bin:$PATH
 
-COPY --from=golang:alpine3.23 /usr/local/go /usr/local/goroot-bootstrap
+COPY --from=golang:alpine3.25 /usr/local/go /usr/local/goroot-bootstrap
 
 # tip-20261127: https://github.com/golang/go/tree/3fabb12ed4319bf21867d5ad5ff0032b9f21c8b1
 ARG GOLANG_COMMIT='3fabb12ed4319bf21867d5ad5ff0032b9f21c8b1'
@@ -110,7 +110,7 @@ RUN set -eux; \
 	[ "$SOURCE_DATE_EPOCH" = "$epoch" ]; \
 	find /target -newer /target/usr/local/go -exec sh -c 'ls -ld "$@" && exit "$#"' -- '{}' +
 
-FROM alpine:3.23
+FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
