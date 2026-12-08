@@ -788,9 +788,9 @@
     ]
   },
   "tip": {
-    "version": "tip-20261127",
+    "version": "tip-20261206",
     "commit": {
-      "version": "3fabb12ed4319bf21867d5ad5ff0032b9f21c8b1"
+      "version": "eb0f49bc956748d26120444f14adfc6fad77e18e"
     },
     "arches": {
       "amd64": {
@@ -864,7 +864,7 @@
         "supported": true
       },
       "src": {
-        "url": "https://github.com/golang/go/archive/3fabb12ed4319bf21867d5ad5ff0032b9f21c8b1.tar.gz",
+        "url": "https://github.com/golang/go/archive/eb0f49bc956748d26120444f14adfc6fad77e18e.tar.gz",
         "supported": false
       },
       "windows-amd64": {
