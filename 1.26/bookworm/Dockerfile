@@ -8,7 +8,7 @@ FROM buildpack-deps:bookworm-scm AS build
 
 ENV PATH /usr/local/go/bin:$PATH
 
-ENV GOLANG_VERSION 1.26.11
+ENV GOLANG_VERSION 1.26.12
 
 RUN set -eux; \
 	now="$(date '+%s')"; \
@@ -16,32 +16,32 @@ RUN set -eux; \
 	url=; \
 	case "$arch" in \
 		'amd64') \
-			url='https://dl.google.com/go/go1.26.11.linux-amd64.tar.gz'; \
-			sha256='9849f4e04ee35303714e34fbc3ac8ab44ea3e448a95aa182f91e3b9b79c710ec'; \
+			url='https://dl.google.com/go/go1.26.12.linux-amd64.tar.gz'; \
+			sha256='625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f'; \
 			;; \
 		'armhf') \
-			url='https://dl.google.com/go/go1.26.11.linux-armv6l.tar.gz'; \
-			sha256='257f2826168ae0eb763eff74d83227dcef0ab9ed16fbf32e21c2678c7e436db5'; \
+			url='https://dl.google.com/go/go1.26.12.linux-armv6l.tar.gz'; \
+			sha256='b74cda955e76d84e418ab126fb8f2c4deeecb182230e36e5e33851d316d9f5b7'; \
 			;; \
 		'arm64') \
-			url='https://dl.google.com/go/go1.26.11.linux-arm64.tar.gz'; \
-			sha256='6c2f29b458b5add0835f18b776f69c8881a6d88428f1484a6da55755e620757e'; \
+			url='https://dl.google.com/go/go1.26.12.linux-arm64.tar.gz'; \
+			sha256='f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428'; \
 			;; \
 		'i386') \
-			url='https://dl.google.com/go/go1.26.11.linux-386.tar.gz'; \
-			sha256='e1d145019e9fef787d1e1aaa089bfd0f211fcc75a47b83253b30355c4e30d64b'; \
+			url='https://dl.google.com/go/go1.26.12.linux-386.tar.gz'; \
+			sha256='27c90290e0dd678741bf3d517e2b7b846b1e4e1239dd6e58ac26064f7e93239a'; \
 			;; \
 		'ppc64el') \
-			url='https://dl.google.com/go/go1.26.11.linux-ppc64le.tar.gz'; \
-			sha256='d0e8ef5248235b37c8eeac5af51b6cf114db3640226ed82b44d4af0d6341a490'; \
+			url='https://dl.google.com/go/go1.26.12.linux-ppc64le.tar.gz'; \
+			sha256='8e4067a1923b4410b7b988850276c150d35305bc771bbab49328c53723f8b304'; \
 			;; \
 		'riscv64') \
-			url='https://dl.google.com/go/go1.26.11.linux-riscv64.tar.gz'; \
-			sha256='5cb341646244a349bdfb0cc7d92f38ed1841b15c49feb50587046fff266b3a64'; \
+			url='https://dl.google.com/go/go1.26.12.linux-riscv64.tar.gz'; \
+			sha256='8894082f552e989c102fff81ad206a5ee7afcd436e31fc20dbb32cdff42f7954'; \
 			;; \
 		's390x') \
-			url='https://dl.google.com/go/go1.26.11.linux-s390x.tar.gz'; \
-			sha256='7d991c350ab49393c4c66e2ddb33c60e5c32bb1446d270afc810efcd275563ac'; \
+			url='https://dl.google.com/go/go1.26.12.linux-s390x.tar.gz'; \
+			sha256='92421d83e1b15eb3fc18cd2028aaebaff77cf22ece79e8bd6b608d584f19f4f8'; \
 			;; \
 		*) echo >&2 "error: unsupported architecture '$arch' (likely packaging update needed)"; exit 1 ;; \
 	esac; \
@@ -122,7 +122,7 @@ RUN set -eux; \
 	fi; \
 	rm -rf /var/lib/apt/lists/*
 
-ENV GOLANG_VERSION 1.26.11
+ENV GOLANG_VERSION 1.26.12
 
 # don't auto-upgrade the gotoolchain
 # https://github.com/docker-library/golang/issues/472
