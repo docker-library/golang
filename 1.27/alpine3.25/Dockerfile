@@ -8,7 +8,7 @@ FROM alpine:3.25 AS build
 
 ENV PATH /usr/local/go/bin:$PATH
 
-ENV GOLANG_VERSION 1.27.4
+ENV GOLANG_VERSION 1.27.5
 
 RUN set -eux; \
 	now="$(date '+%s')"; \
@@ -22,36 +22,36 @@ RUN set -eux; \
 	url=; \
 	case "$arch" in \
 		'x86_64') \
-			url='https://dl.google.com/go/go1.27.4.linux-amd64.tar.gz'; \
-			sha256='7226736c2339719cda28fbf3a54d71aa63bcefe376e98cef00034268dab24840'; \
+			url='https://dl.google.com/go/go1.27.5.linux-amd64.tar.gz'; \
+			sha256='174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91'; \
 			;; \
 		'armhf') \
-			url='https://dl.google.com/go/go1.27.4.linux-armv6l.tar.gz'; \
-			sha256='e50964c41c6e187375387939e2f380de7250eba44e2259dfeb75c540d9d585c3'; \
+			url='https://dl.google.com/go/go1.27.5.linux-armv6l.tar.gz'; \
+			sha256='405cb7f96e3be002c3751cff0ee4ac18a64358e3bb7c4a33321e91efbaca8b66'; \
 			;; \
 		'armv7') \
-			url='https://dl.google.com/go/go1.27.4.linux-armv6l.tar.gz'; \
-			sha256='e50964c41c6e187375387939e2f380de7250eba44e2259dfeb75c540d9d585c3'; \
+			url='https://dl.google.com/go/go1.27.5.linux-armv6l.tar.gz'; \
+			sha256='405cb7f96e3be002c3751cff0ee4ac18a64358e3bb7c4a33321e91efbaca8b66'; \
 			;; \
 		'aarch64') \
-			url='https://dl.google.com/go/go1.27.4.linux-arm64.tar.gz'; \
-			sha256='3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92'; \
+			url='https://dl.google.com/go/go1.27.5.linux-arm64.tar.gz'; \
+			sha256='6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb'; \
 			;; \
 		'x86') \
-			url='https://dl.google.com/go/go1.27.4.linux-386.tar.gz'; \
-			sha256='6ecb45737d2315acb0dbbc97ea8e13e7c19d4c796abe8d68907c40bce6f50bf7'; \
+			url='https://dl.google.com/go/go1.27.5.linux-386.tar.gz'; \
+			sha256='55e419f43a03c4e560658ffc0ba28b4c7c1e0b7b609305bfc3afebf0f996e1c1'; \
 			;; \
 		'ppc64le') \
-			url='https://dl.google.com/go/go1.27.4.linux-ppc64le.tar.gz'; \
-			sha256='f508314644fa6f466d1935f8a34f01e7980092a4730bfb9d7fa3ffde81910d20'; \
+			url='https://dl.google.com/go/go1.27.5.linux-ppc64le.tar.gz'; \
+			sha256='2583e61e6f328806a95eada232b016ef845e8ee0623c71d796873a6da2fe4085'; \
 			;; \
 		'riscv64') \
-			url='https://dl.google.com/go/go1.27.4.linux-riscv64.tar.gz'; \
-			sha256='19e9c376178180588954a896baca95f8baa03b69216f18316af4ee2c251cc623'; \
+			url='https://dl.google.com/go/go1.27.5.linux-riscv64.tar.gz'; \
+			sha256='ee1248d3a7674e01d2d28845a7a81c7e8b00d7ce5552043c2ed51363fdb27097'; \
 			;; \
 		's390x') \
-			url='https://dl.google.com/go/go1.27.4.linux-s390x.tar.gz'; \
-			sha256='4e56b1b9f26c649c1f3dc61fd16443d0154bd0860e59a8032b4cb05ac42f283e'; \
+			url='https://dl.google.com/go/go1.27.5.linux-s390x.tar.gz'; \
+			sha256='8c5e9f9734743ec4a34ff91fd3fb6a86343b889d3f28fda409917f1c6e946fa3'; \
 			;; \
 		*) echo >&2 "error: unsupported architecture '$arch' (likely packaging update needed)"; exit 1 ;; \
 	esac; \
@@ -114,7 +114,7 @@ FROM alpine:3.25
 
 RUN apk add --no-cache ca-certificates
 
-ENV GOLANG_VERSION 1.27.4
+ENV GOLANG_VERSION 1.27.5
 
 # don't auto-upgrade the gotoolchain
 # https://github.com/docker-library/golang/issues/472
