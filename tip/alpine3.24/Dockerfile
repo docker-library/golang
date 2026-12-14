@@ -10,8 +10,8 @@ ENV PATH /usr/local/go/bin:$PATH
 
 COPY --from=golang:alpine3.24 /usr/local/go /usr/local/goroot-bootstrap
 
-# tip-20261206: https://github.com/golang/go/tree/eb0f49bc956748d26120444f14adfc6fad77e18e
-ARG GOLANG_COMMIT='eb0f49bc956748d26120444f14adfc6fad77e18e'
+# tip-20261212: https://github.com/golang/go/tree/8b66a5f5102d116d51deb9fcf0619e908ec192ac
+ARG GOLANG_COMMIT='8b66a5f5102d116d51deb9fcf0619e908ec192ac'
 ENV GOLANG_COMMIT $GOLANG_COMMIT
 
 RUN set -eux; \
