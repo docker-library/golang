@@ -1,4 +1,389 @@
 {
+  "1.28-rc": {
+    "version": "1.28rc1",
+    "arches": {
+      "amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-amd64.tar.gz",
+        "sha256": "5c92e3a1f302de11de60a77b8ce7947f5ac9af3b9b42902b105ea480ccc62665",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "amd64",
+          "GOAMD64": "v1"
+        },
+        "supported": true
+      },
+      "arm32v5": {
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "arm",
+          "GOARM": "5"
+        },
+        "supported": false
+      },
+      "arm32v6": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-armv6l.tar.gz",
+        "sha256": "22fda55685ec505f621ce8d88bed3f61850e40cf6ace0dfd7267c65ad619b370",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "arm",
+          "GOARM": "6"
+        },
+        "supported": true
+      },
+      "arm32v7": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-armv6l.tar.gz",
+        "sha256": "22fda55685ec505f621ce8d88bed3f61850e40cf6ace0dfd7267c65ad619b370",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "arm",
+          "GOARM": "7"
+        },
+        "supported": true
+      },
+      "arm64v8": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-arm64.tar.gz",
+        "sha256": "75498418ef33eb9bc372edc6da2844ab06e6b3e88ddec5bf095168ef998e1e7a",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "arm64",
+          "GOARM64": "v8.0"
+        },
+        "supported": true
+      },
+      "darwin-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.darwin-amd64.tar.gz",
+        "sha256": "671db5e5d45c1d34c831a610fd9d7460fafa8fe0199ec2b6073e70230eec3758",
+        "env": {
+          "GOOS": "darwin",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "darwin-arm64v8": {
+        "url": "https://dl.google.com/go/go1.28rc1.darwin-arm64.tar.gz",
+        "sha256": "9633d23998f703c693263809b855b06fb5437cd44a480c094306784383d4bd89",
+        "env": {
+          "GOOS": "darwin",
+          "GOARCH": "arm64"
+        },
+        "supported": false
+      },
+      "dragonfly-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.dragonfly-amd64.tar.gz",
+        "sha256": "42025760deec6f81e7028b5eea5fb61477d63147abad97160d9893f280cad477",
+        "env": {
+          "GOOS": "dragonfly",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "freebsd-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.freebsd-amd64.tar.gz",
+        "sha256": "3fa9fc42265fcf7ba2a090084127a32353a5e6faca19f11303f73d45c869243a",
+        "env": {
+          "GOOS": "freebsd",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "freebsd-arm": {
+        "url": "https://dl.google.com/go/go1.28rc1.freebsd-arm.tar.gz",
+        "sha256": "2eb175bfe9faef06a09d8f1c6d7ac7a29dff359a8cc01d44491de4e49150b5d1",
+        "env": {
+          "GOOS": "freebsd",
+          "GOARCH": "arm"
+        },
+        "supported": false
+      },
+      "freebsd-arm64v8": {
+        "url": "https://dl.google.com/go/go1.28rc1.freebsd-arm64.tar.gz",
+        "sha256": "ee4439abf29a1c3c902e928e3ccf7fb02c2d7c1aad725f5b32579f1e005bf4f7",
+        "env": {
+          "GOOS": "freebsd",
+          "GOARCH": "arm64"
+        },
+        "supported": false
+      },
+      "freebsd-i386": {
+        "url": "https://dl.google.com/go/go1.28rc1.freebsd-386.tar.gz",
+        "sha256": "3037b0152be670a710b708827fea18ae69cfdfc7f676e7dc67ed28f29456f4fd",
+        "env": {
+          "GOOS": "freebsd",
+          "GOARCH": "386"
+        },
+        "supported": false
+      },
+      "i386": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-386.tar.gz",
+        "sha256": "0640e3689ede4605bff3848a387fd0e548114d48a4cf2d804a3d1228178288ce",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "386",
+          "GO386": "softfloat"
+        },
+        "supported": true
+      },
+      "illumos-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.illumos-amd64.tar.gz",
+        "sha256": "cced52ccaedc744aab25fb215b4c75359ebe7b58b48fde5bb13f7ecbd1f4eade",
+        "env": {
+          "GOOS": "illumos",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "loong64": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-loong64.tar.gz",
+        "sha256": "322384c15811f63c5a9932a50397793e140ca682ec094be5e2c762b7aa488f49",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "loong64"
+        },
+        "supported": false
+      },
+      "mips": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-mips.tar.gz",
+        "sha256": "1d4f62be57d40a1eb6b76f4c4b49da78f46392c43827cb63a87a173ef0f033bc",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "mips"
+        },
+        "supported": false
+      },
+      "mips64": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-mips64.tar.gz",
+        "sha256": "501e7f49338f6625d7a32d8015be8ebe816d1e72cb450021d2a933db5466627e",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "mips64"
+        },
+        "supported": false
+      },
+      "mips64le": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-mips64le.tar.gz",
+        "sha256": "c610002fefe312c252089e40667f2790fc8035ed5b86a300f20f60e1440a1346",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "mips64le"
+        },
+        "supported": false
+      },
+      "mipsle": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-mipsle.tar.gz",
+        "sha256": "3ff62e8a9fbf7ebc7f98c3340616c92661f6cc5087d42d1b85f43d32a2f64c13",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "mipsle"
+        },
+        "supported": false
+      },
+      "netbsd-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.netbsd-amd64.tar.gz",
+        "sha256": "f846db1f34c47e63a5c4d5b544ff421ec18ff16869a1953759c5759fd9e590d2",
+        "env": {
+          "GOOS": "netbsd",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "netbsd-arm": {
+        "url": "https://dl.google.com/go/go1.28rc1.netbsd-arm.tar.gz",
+        "sha256": "8beaeeb5581d662b5013869e9f589db53190eb9aee6f7843df05b2b1a0022c90",
+        "env": {
+          "GOOS": "netbsd",
+          "GOARCH": "arm"
+        },
+        "supported": false
+      },
+      "netbsd-arm64v8": {
+        "url": "https://dl.google.com/go/go1.28rc1.netbsd-arm64.tar.gz",
+        "sha256": "fa796b3f18f5c0d5c91fb13519510437502ffde033a9f5845b0a8a4d2e3a64f7",
+        "env": {
+          "GOOS": "netbsd",
+          "GOARCH": "arm64"
+        },
+        "supported": false
+      },
+      "netbsd-i386": {
+        "url": "https://dl.google.com/go/go1.28rc1.netbsd-386.tar.gz",
+        "sha256": "e21ea61a9c39d0e6468342fabd81fd14db6be230e32ac49769caf973199093db",
+        "env": {
+          "GOOS": "netbsd",
+          "GOARCH": "386"
+        },
+        "supported": false
+      },
+      "openbsd-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.openbsd-amd64.tar.gz",
+        "sha256": "d05f3940639d8362f89ebf0df1c882fd829bf2fe0612ba35e6e89d6c8c2c290e",
+        "env": {
+          "GOOS": "openbsd",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "openbsd-arm": {
+        "url": "https://dl.google.com/go/go1.28rc1.openbsd-arm.tar.gz",
+        "sha256": "d324895550f54bc52154360fe6ffe6fce3ff0bab59daf454238442c2e698e82d",
+        "env": {
+          "GOOS": "openbsd",
+          "GOARCH": "arm"
+        },
+        "supported": false
+      },
+      "openbsd-arm64v8": {
+        "url": "https://dl.google.com/go/go1.28rc1.openbsd-arm64.tar.gz",
+        "sha256": "c2a7b09806a0876096610fb1e4714cbd9838d28d06afa3e0b101d0dfdf6553f9",
+        "env": {
+          "GOOS": "openbsd",
+          "GOARCH": "arm64"
+        },
+        "supported": false
+      },
+      "openbsd-i386": {
+        "url": "https://dl.google.com/go/go1.28rc1.openbsd-386.tar.gz",
+        "sha256": "fb1e4f6e907ce985c7413d2a32471aea7af9e16329dac0c784f113bc8a1ee812",
+        "env": {
+          "GOOS": "openbsd",
+          "GOARCH": "386"
+        },
+        "supported": false
+      },
+      "openbsd-ppc64": {
+        "url": "https://dl.google.com/go/go1.28rc1.openbsd-ppc64.tar.gz",
+        "sha256": "e067035faa12aefa968bf6803b347920bf3078a3a18ffad814c3aa68b68e2cba",
+        "env": {
+          "GOOS": "openbsd",
+          "GOARCH": "ppc64"
+        },
+        "supported": false
+      },
+      "openbsd-riscv64": {
+        "url": "https://dl.google.com/go/go1.28rc1.openbsd-riscv64.tar.gz",
+        "sha256": "1f9152b5a58f86a386e00357b671f55b32324dd00ba070d1496fb4f97807f71c",
+        "env": {
+          "GOOS": "openbsd",
+          "GOARCH": "riscv64"
+        },
+        "supported": false
+      },
+      "plan9-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.plan9-amd64.tar.gz",
+        "sha256": "828574c9ecc2e41caa335d0c81ce6d6376ceecb69698d9191adc304febe05fee",
+        "env": {
+          "GOOS": "plan9",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "plan9-arm": {
+        "url": "https://dl.google.com/go/go1.28rc1.plan9-arm.tar.gz",
+        "sha256": "fa9159b033338155c82e08e97a79c5e4120ba76385685a147898d04967c4943d",
+        "env": {
+          "GOOS": "plan9",
+          "GOARCH": "arm"
+        },
+        "supported": false
+      },
+      "plan9-i386": {
+        "url": "https://dl.google.com/go/go1.28rc1.plan9-386.tar.gz",
+        "sha256": "989ad0b06b1160d626c5bfeb9550e667f96dacd003e242efecf472f08799a200",
+        "env": {
+          "GOOS": "plan9",
+          "GOARCH": "386"
+        },
+        "supported": false
+      },
+      "ppc64": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-ppc64.tar.gz",
+        "sha256": "fd1c4ed5df1da36e7cfaed6a72325742f28cf6d3a0d4a514d71d22a603f54a7e",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "ppc64"
+        },
+        "supported": false
+      },
+      "ppc64le": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-ppc64le.tar.gz",
+        "sha256": "fde0b7f454f5edff8c9829137364d28375e1df30ef69731f2c8c14660d655e05",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "ppc64le"
+        },
+        "supported": true
+      },
+      "riscv64": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-riscv64.tar.gz",
+        "sha256": "60a2fd7e583b3cfe4b85efefc9a5944dd9f0dc8bdd3a0ec4172714a0e058a891",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "riscv64",
+          "GORISCV64": "rva20u64"
+        },
+        "supported": true
+      },
+      "s390x": {
+        "url": "https://dl.google.com/go/go1.28rc1.linux-s390x.tar.gz",
+        "sha256": "6a0366ccce89a4f7cef4182536861e3764f4025b077bcb4a74d397c4a6b3a4d9",
+        "env": {
+          "GOOS": "linux",
+          "GOARCH": "s390x"
+        },
+        "supported": true
+      },
+      "solaris-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.solaris-amd64.tar.gz",
+        "sha256": "d9f2c4427bbbf974c9549e46d8493cb2cf76583314ead6a9992efcad9eb57504",
+        "env": {
+          "GOOS": "solaris",
+          "GOARCH": "amd64"
+        },
+        "supported": false
+      },
+      "src": {
+        "url": "https://dl.google.com/go/go1.28rc1.src.tar.gz",
+        "sha256": "5a3034baa92b62f89165c62094a346343438bf57eb6938ef60767835da2dddc2",
+        "supported": false
+      },
+      "windows-amd64": {
+        "url": "https://dl.google.com/go/go1.28rc1.windows-amd64.zip",
+        "sha256": "61a1e4799954a7cebdfb27f688eff6b9aca04c166e2918ccfb07376ecd30f8e0",
+        "env": {
+          "GOOS": "windows",
+          "GOARCH": "amd64"
+        },
+        "supported": true
+      },
+      "windows-arm64v8": {
+        "url": "https://dl.google.com/go/go1.28rc1.windows-arm64.zip",
+        "sha256": "5b3264795206c6f12365e78aeb2665f3c36014158ffdec9556e79068c8dc4bc9",
+        "env": {
+          "GOOS": "windows",
+          "GOARCH": "arm64"
+        },
+        "supported": false
+      },
+      "windows-i386": {
+        "url": "https://dl.google.com/go/go1.28rc1.windows-386.zip",
+        "sha256": "21e60ee4e5230c43f1ce312c1ed6cf105d459bcf1dfacc73709ae2f583dd18b0",
+        "env": {
+          "GOOS": "windows",
+          "GOARCH": "386"
+        },
+        "supported": false
+      }
+    },
+    "variants": [
+      "trixie",
+      "bookworm",
+      "alpine3.25",
+      "alpine3.24",
+      "windows/windowsservercore-ltsc2025",
+      "windows/windowsservercore-ltsc2022",
+      "windows/nanoserver-ltsc2025",
+      "windows/nanoserver-ltsc2022"
+    ]
+  },
   "1.27": {
     "version": "1.27.5",
     "arches": {
